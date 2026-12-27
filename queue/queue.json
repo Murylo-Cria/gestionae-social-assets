@@ -2,7 +2,7 @@
  "autorizado": true,
  "conta": "gestionae",
  "fuso": "America/Sao_Paulo",
- "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@cd8d6e9bfadc24523c7f218255ec884af3247952/",
+ "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@258aa03d06441a8dc42be06fa6011e528369e1bf/",
  "itens": [
   {
    "id": "story-st01_seg",
@@ -447,6 +447,321 @@
    ],
    "legenda": "O Rafa corta toda semana há um ano e pediu um preço melhor pra quem é fiel. O Seu Jonas não sabia nem se ele voltava no mês seguinte. Com o Clube de assinatura do Gestionaê Barber, o cliente assina uma vez e a cobrança acontece sozinha todo mês.\n\nSua barbearia já tem cliente que paga mensalidade?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestaodebarbearia #gestionae",
    "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st02_seg",
+   "quando": "2027-01-04T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st02_seg.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a enquete: Sim / Não.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-barber-ep12",
+   "quando": "2027-01-04T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/barber-ep12.mp4"
+   ],
+   "legenda": "O Seu Jonas ainda fecha o mês no caderninho e o Dudu já fez a conta sozinho. O Resumo do mês do Gestionaê Barber mostra quanto entrou, quantos atendimentos e o ticket médio.\n\nVocê fecha o seu mês no caderninho?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st01_seg",
+   "quando": "2027-01-04T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st01_seg.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a caixa de perguntas.",
+   "status": "pendente"
+  },
+  {
+   "id": "imagem-feed1",
+   "quando": "2027-01-04T9:00:00-03:00",
+   "tipo": "imagem",
+   "midia": [
+    "media/semana-02/feed1_barber.png"
+   ],
+   "legenda": "Barbeiro que só descobre a comissão no fim do mês trabalha no escuro. No Gestionaê Barber, cada atendimento fechado entra na comissão do barbeiro.\n\nNa sua barbearia o barbeiro sabe quanto fez no dia?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st04_ter",
+   "quando": "2027-01-05T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st04_ter.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a enquete: Sei na hora / Preciso procurar.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-detail-ep4",
+   "quando": "2027-01-05T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/detail-ep4.mp4"
+   ],
+   "legenda": "O Marcão tem jantar às sete e na estética ninguém sabia onde estava o carro dele. No pátio do Gestionaê Detail cada carro fica na sua etapa.\n\nQuanto tempo você leva para dizer onde está um carro?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st03_ter",
+   "quando": "2027-01-05T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st03_ter.png"
+   ],
+   "legenda": "",
+   "manual": "Compartilhe o Reel do Detail Ep 4 por cima.",
+   "status": "pendente"
+  },
+  {
+   "id": "carrossel-w2-car1",
+   "quando": "2027-01-05T9:00:00-03:00",
+   "tipo": "carrossel",
+   "midia": [
+    "media/semana-02/car1_01.png",
+    "media/semana-02/car1_02.png",
+    "media/semana-02/car1_03.png",
+    "media/semana-02/car1_04.png",
+    "media/semana-02/car1_05.png",
+    "media/semana-02/car1_06.png",
+    "media/semana-02/car1_07.png"
+   ],
+   "legenda": "Quase sempre o cliente não some por raiva. É esquecimento. Em Contatos, o Gestionaê Barber mostra quem está sem voltar e já traz a mensagem pronta.\n\nQuantos clientes sumiram da sua barbearia este mês?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st06_qua",
+   "quando": "2027-01-06T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st06_qua.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a caixa de perguntas.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-barber-ep13",
+   "quando": "2027-01-06T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/barber-ep13.mp4"
+   ],
+   "legenda": "O Tigrão tentou levar o Dudu. No Gestionaê Barber a comissão aparece por atendimento, e o barbeiro sabe quanto fez no dia.\n\nO seu barbeiro sabe quanto fez hoje?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbeiro #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st05_qua",
+   "quando": "2027-01-06T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st05_qua.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a enquete: Sabe / Só no fim do mês.",
+   "status": "pendente"
+  },
+  {
+   "id": "imagem-feed2",
+   "quando": "2027-01-06T9:00:00-03:00",
+   "tipo": "imagem",
+   "midia": [
+    "media/semana-02/feed2_detail.png"
+   ],
+   "legenda": "Serviço extra sem aviso vira discussão na entrega. No Gestionaê Detail, o orçamento da vistoria vai para o cliente aprovar antes de você executar.\n\nJá fez um serviço extra e ouviu \"eu não pedi isso\"?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st08_qui",
+   "quando": "2027-01-07T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st08_qui.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a enquete: Já / Nunca.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-detail-ep5",
+   "quando": "2027-01-07T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/detail-ep5.mp4"
+   ],
+   "legenda": "Dois clientes chegaram às nove, cada um com a sua mensagem. A agenda do Gestionaê Detail só oferece horário livre.\n\nJá aconteceu isso aí?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st07_qui",
+   "quando": "2027-01-07T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st07_qui.png"
+   ],
+   "legenda": "",
+   "manual": "Compartilhe o Reel do Detail Ep 5 por cima.",
+   "status": "pendente"
+  },
+  {
+   "id": "carrossel-w2-car2",
+   "quando": "2027-01-07T9:00:00-03:00",
+   "tipo": "carrossel",
+   "midia": [
+    "media/semana-02/car2_01.png",
+    "media/semana-02/car2_02.png",
+    "media/semana-02/car2_03.png",
+    "media/semana-02/car2_04.png",
+    "media/semana-02/car2_05.png",
+    "media/semana-02/car2_06.png",
+    "media/semana-02/car2_07.png"
+   ],
+   "legenda": "Carro no pátio, cada um achando que o outro cuidou. No Gestionaê Detail, cada carro fica numa etapa e o orçamento vai para o cliente aprovar antes de executar.\n\nVocê sabe responder na hora quando o cliente liga?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st10_sex",
+   "quando": "2027-01-08T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st10_sex.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione o sticker de link para o teste grátis.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-barber-ep14",
+   "quando": "2027-01-08T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/barber-ep14.mp4"
+   ],
+   "legenda": "Mil panfletos na praça e o cliente novo veio por indicação. No Gestionaê Barber você vê de onde cada cliente veio.\n\nDe onde veio o seu último cliente?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st09_sex",
+   "quando": "2027-01-08T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st09_sex.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a caixa de perguntas.",
+   "status": "pendente"
+  },
+  {
+   "id": "imagem-feed3",
+   "quando": "2027-01-08T9:00:00-03:00",
+   "tipo": "imagem",
+   "midia": [
+    "media/semana-02/feed3_lucro.png"
+   ],
+   "legenda": "Casa cheia não quer dizer dinheiro sobrando. O Gestionaê Barber fecha o resumo do mês, e o Gestionaê Detail mostra o lucro no Financeiro.\n\nVocê sabe o lucro do mês passado? Responda: sei, mais ou menos ou não.\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "carrossel-w2-car3",
+   "quando": "2027-01-09T10:00:00-03:00",
+   "tipo": "carrossel",
+   "midia": [
+    "media/semana-02/car3_01.png",
+    "media/semana-02/car3_02.png",
+    "media/semana-02/car3_03.png",
+    "media/semana-02/car3_04.png",
+    "media/semana-02/car3_05.png",
+    "media/semana-02/car3_06.png",
+    "media/semana-02/car3_07.png"
+   ],
+   "legenda": "Faturar não é lucrar. Cinco coisas para conferir toda semana: o que entrou, o que saiu, o que vence logo, de onde vem o cliente e quem está sem voltar.\n\nQual dessas você ainda não confere?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st12_sab",
+   "quando": "2027-01-09T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st12_sab.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a enquete: Sei / Não sei.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-detail-ep6",
+   "quando": "2027-01-09T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/detail-ep6.mp4"
+   ],
+   "legenda": "O post-it com a conta ficou perdido e a conta venceu. O Financeiro do Gestionaê Detail avisa antes do vencimento e mostra o lucro do mês.\n\nVocê sabe quanto sobrou no mês passado?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#esteticaautomotiva #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st11_sab",
+   "quando": "2027-01-09T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st11_sab.png"
+   ],
+   "legenda": "",
+   "manual": "Compartilhe o carrossel 3 do feed por cima.",
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st14_dom",
+   "quando": "2027-01-10T13:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st14_dom.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a caixa de perguntas.",
+   "status": "pendente"
+  },
+  {
+   "id": "reel-barber-ep15",
+   "quando": "2027-01-10T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/barber-ep15.mp4"
+   ],
+   "legenda": "Uma piada e uma intimação: as duas mensagens para o cliente que sumiu estavam erradas. Em Contatos do Gestionaê Barber a mensagem já vem pronta.\n\nComo você chama quem sumiu?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #gestionae",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "story-w2-st13_dom",
+   "quando": "2027-01-10T8:00:00-03:00",
+   "tipo": "story",
+   "midia": [
+    "media/semana-02/st13_dom.png"
+   ],
+   "legenda": "",
+   "manual": "Adicione a enquete: Barbearia / Estética.",
    "status": "pendente"
   }
  ]
