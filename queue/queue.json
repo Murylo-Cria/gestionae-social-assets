@@ -2,7 +2,7 @@
  "autorizado": true,
  "conta": "gestionae",
  "fuso": "America/Sao_Paulo",
- "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@f0636fe8802043953d503f2590f458dc909e65e6/",
+ "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@cd8d6e9bfadc24523c7f218255ec884af3247952/",
  "itens": [
   {
    "id": "story-st01_seg",
@@ -435,6 +435,17 @@
     "media/semana-01/st14_dom.png"
    ],
    "legenda": "",
+   "manual": null,
+   "status": "pendente"
+  },
+  {
+   "id": "reel-barber-ep11",
+   "quando": "2027-01-03T18:00:00-03:00",
+   "tipo": "reel",
+   "midia": [
+    "media/semana-02/barber-ep11.mp4"
+   ],
+   "legenda": "O Rafa corta toda semana há um ano e pediu um preço melhor pra quem é fiel. O Seu Jonas não sabia nem se ele voltava no mês seguinte. Com o Clube de assinatura do Gestionaê Barber, o cliente assina uma vez e a cobrança acontece sozinha todo mês.\n\nSua barbearia já tem cliente que paga mensalidade?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestaodebarbearia #gestionae",
    "manual": null,
    "status": "pendente"
   }
