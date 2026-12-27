@@ -1,5 +1,5 @@
 {
- "autorizado": false,
+ "autorizado": true,
  "conta": "gestionae",
  "fuso": "America/Sao_Paulo",
  "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@f0636fe8802043953d503f2590f458dc909e65e6/",
