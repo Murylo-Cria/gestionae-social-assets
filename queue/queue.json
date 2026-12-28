@@ -24,7 +24,7 @@
    ],
    "legenda": "Chamar custa um minuto. Cadeira vazia custa o dia inteiro. Separe 5 clientes que sumiram e mande mensagem hoje. No Gestionaê Barber, os Contatos mostram quem está sem voltar.\n\nQuantos clientes você vai chamar hoje?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestaodebarbearia #gestionae",
    "manual": null,
-   "status": "pendente"
+   "status": "postado"
   },
   {
    "id": "reel-barber-ep2",
@@ -33,9 +33,10 @@
    "midia": [
     "media/semana-01/barber-ep02.mp4"
    ],
-   "legenda": "O Rafa cortava de 15 em 15 dias e sumiu por dois meses. Ninguém ligou, e ele foi parar na barbearia do Tigrão. No Gestionaê Barber você manda uma mensagem pronta para quem sumiu.\n\nQuantos clientes sumiram da sua barbearia este mês?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestaodebarbearia #gestionae",
+   "legenda": "O Rafa sumiu por dois meses e ninguém ligou. No Gestionaê Barber você manda uma mensagem pronta para quem sumiu. Teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente"
+   "status": "postado",
+   "marcar_ia": true
   },
   {
    "id": "story-st02_seg",
