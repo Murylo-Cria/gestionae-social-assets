@@ -162,7 +162,7 @@
   },
   {
    "id": "reel-detail-corte-1b",
-   "quando": "2026-12-30T12:00:00-03:00",
+   "quando": "2027-01-01T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-corte-1b.mp4"
@@ -225,7 +225,7 @@
   },
   {
    "id": "reel-detail-ep2",
-   "quando": "2026-12-31T12:00:00-03:00",
+   "quando": "2026-12-30T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-ep2.mp4"
@@ -283,7 +283,7 @@
   },
   {
    "id": "reel-detail-corte-2a",
-   "quando": "2027-01-01T12:00:00-03:00",
+   "quando": "2027-01-02T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-corte-2a.mp4"
@@ -346,7 +346,7 @@
   },
   {
    "id": "reel-detail-corte-2b",
-   "quando": "2027-01-02T12:00:00-03:00",
+   "quando": "2027-01-03T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-corte-2b.mp4"
@@ -392,7 +392,7 @@
   },
   {
    "id": "reel-detail-ep3",
-   "quando": "2027-01-03T12:00:00-03:00",
+   "quando": "2026-12-31T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-ep3.mp4"
