@@ -111,7 +111,7 @@
    ],
    "legenda": "O Beto diz que o carro foi riscado na lavagem, e o Valter precisa provar que não. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente",
+   "status": "cancelado",
    "marcar_ia": true
   },
   {
@@ -169,7 +169,7 @@
    ],
    "legenda": "Na entrada, a vistoria em 3D marca cada detalhe do carro antes de lavar. Na saída, nada de discussão. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente",
+   "status": "cancelado",
    "marcar_ia": true
   },
   {
@@ -225,7 +225,7 @@
   },
   {
    "id": "reel-detail-ep2",
-   "quando": "2026-12-30T12:00:00-03:00",
+   "quando": "2026-12-29T13:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-ep2.mp4"
@@ -290,7 +290,7 @@
    ],
    "legenda": "O cliente do polimento sumiu há meses e ninguém percebeu. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente",
+   "status": "cancelado",
    "marcar_ia": true
   },
   {
@@ -353,7 +353,7 @@
    ],
    "legenda": "Em Contatos, o Gestionaê Detail mostra quem está sem voltar e deixa uma mensagem pronta para chamar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente",
+   "status": "cancelado",
    "marcar_ia": true
   },
   {
@@ -392,7 +392,7 @@
   },
   {
    "id": "reel-detail-ep3",
-   "quando": "2026-12-31T12:00:00-03:00",
+   "quando": "2026-12-30T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-01/detail-ep3.mp4"
@@ -457,7 +457,7 @@
    ],
    "legenda": "Lavagem avulsa depende de o cliente lembrar de voltar. Veja como o Valter resolveu. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente",
+   "status": "cancelado",
    "marcar_ia": true
   },
   {
@@ -521,7 +521,7 @@
    ],
    "legenda": "Clube de lavagens: o cliente assina, a cobrança é automática, o que está no plano sai incluído. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
    "manual": null,
-   "status": "pendente",
+   "status": "cancelado",
    "marcar_ia": true
   },
   {
@@ -572,7 +572,7 @@
   },
   {
    "id": "reel-detail-ep4",
-   "quando": "2027-01-06T12:00:00-03:00",
+   "quando": "2026-12-31T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-02/detail-ep4.mp4"
@@ -636,7 +636,7 @@
   },
   {
    "id": "reel-detail-ep5",
-   "quando": "2027-01-07T12:00:00-03:00",
+   "quando": "2027-01-01T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-02/detail-ep5.mp4"
@@ -694,7 +694,7 @@
   },
   {
    "id": "reel-detail-ep6",
-   "quando": "2027-01-08T12:00:00-03:00",
+   "quando": "2027-01-02T12:00:00-03:00",
    "tipo": "reel",
    "midia": [
     "media/semana-02/detail-ep6.mp4"
