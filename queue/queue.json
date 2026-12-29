@@ -1,805 +1,887 @@
 {
- "autorizado": true,
- "conta": "gestionae",
- "fuso": "America/Sao_Paulo",
- "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@44f521a60b33fc876c9c7c4ae5920e90743f8d04/",
- "itens": [
-  {
-   "id": "story-st01_seg",
-   "quando": "2026-12-28T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st01_seg.png"
-   ],
-   "legenda": "",
-   "manual": "Compartilhe o Reel do Ep 1 por cima.",
-   "status": "pendente"
-  },
-  {
-   "id": "feed-feed1_barber",
-   "quando": "2026-12-28T09:00:00-03:00",
-   "tipo": "imagem",
-   "midia": [
-    "media/semana-01/feed1_barber.png"
-   ],
-   "legenda": "Chamar custa um minuto. Cadeira vazia custa o dia inteiro. Separe 5 clientes que sumiram e mande mensagem hoje. No Gestionaê Barber, os Contatos mostram quem está sem voltar.\n\nQuantos clientes você vai chamar hoje?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestaodebarbearia #gestionae",
-   "manual": null,
-   "status": "postado"
-  },
-  {
-   "id": "reel-barber-ep2",
-   "quando": "2026-12-28T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep02.mp4"
-   ],
-   "legenda": "O Rafa sumiu por dois meses e ninguém ligou. No Gestionaê Barber você manda uma mensagem pronta para quem sumiu. Teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "postado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st02_seg",
-   "quando": "2026-12-28T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st02_seg.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sim / Quase nunca.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-detail-ep1",
-   "quando": "2026-12-28T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-ep1.mp4"
-   ],
-   "legenda": "O Beto jura que o risco no carro veio da lavagem. Sem registro, é a palavra de um contra a do outro. Na entrada, o Gestionaê Detail marca cada detalhe do carro em 3D, antes de lavar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "postado",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-barber-ep3",
-   "quando": "2026-12-28T21:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep03.mp4"
-   ],
-   "legenda": "Terça, 15h, ninguém na barbearia, e o aluguel vence do mesmo jeito. Ainda tem o Tigrão tentando levar o Dudu. Veja os dias vazios da agenda e chame quem pode vir. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "postado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st03_ter",
-   "quando": "2026-12-29T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st03_ter.png"
-   ],
-   "legenda": "",
-   "manual": null,
-   "status": "pendente"
-  },
-  {
-   "id": "carrossel-car1",
-   "quando": "2026-12-29T09:00:00-03:00",
-   "tipo": "carrossel",
-   "midia": [
-    "media/semana-01/car1_01.png",
-    "media/semana-01/car1_02.png",
-    "media/semana-01/car1_03.png",
-    "media/semana-01/car1_04.png",
-    "media/semana-01/car1_05.png",
-    "media/semana-01/car1_06.png",
-    "media/semana-01/car1_07.png"
-   ],
-   "legenda": "Comissão no caderno, cliente que some, terça vazia, caixa que não bate e mensalidade cobrada na mão. Qual desses furos pesa mais na sua barbearia? Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-corte-1a",
-   "quando": "2026-12-29T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-corte-1a.mp4"
-   ],
-   "legenda": "O Beto diz que o carro foi riscado na lavagem, e o Valter precisa provar que não. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "cancelado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st04_ter",
-   "quando": "2026-12-29T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st04_ter.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a caixa de perguntas.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep4",
-   "quando": "2026-12-29T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep04.mp4"
-   ],
-   "legenda": "Dois clientes, um horário, uma cadeira. Um marcou no zap, o outro no caderno. Uma agenda só, com o horário livre à vista, evita esse sufoco. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st05_qua",
-   "quando": "2026-12-30T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st05_qua.png"
-   ],
-   "legenda": "",
-   "manual": "Compartilhe o Reel do Detail por cima.",
-   "status": "pendente"
-  },
-  {
-   "id": "feed-feed2_detail",
-   "quando": "2026-12-30T09:00:00-03:00",
-   "tipo": "imagem",
-   "midia": [
-    "media/semana-01/feed2_detail.png"
-   ],
-   "legenda": "Registre o carro antes de lavar. Foto, anotação ou 3D: o que importa é provar como ele chegou. No Gestionaê Detail, a vistoria é em 3D, com cada marca no lugar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-corte-1b",
-   "quando": "2027-01-01T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-corte-1b.mp4"
-   ],
-   "legenda": "Na entrada, a vistoria em 3D marca cada detalhe do carro antes de lavar. Na saída, nada de discussão. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "cancelado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st06_qua",
-   "quando": "2026-12-30T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st06_qua.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sempre / Às vezes.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep5",
-   "quando": "2026-12-30T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep05.mp4"
-   ],
-   "legenda": "Faltam quarenta reais no caixa e cada um anotou num lugar. No fechamento, o esperado e o contado ficam lado a lado. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st07_qui",
-   "quando": "2026-12-31T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st07_qui.png"
-   ],
-   "legenda": "",
-   "manual": null,
-   "status": "pendente"
-  },
-  {
-   "id": "carrossel-car2",
-   "quando": "2026-12-31T09:00:00-03:00",
-   "tipo": "carrossel",
-   "midia": [
-    "media/semana-01/car2_01.png",
-    "media/semana-01/car2_02.png",
-    "media/semana-01/car2_03.png",
-    "media/semana-01/car2_04.png",
-    "media/semana-01/car2_05.png",
-    "media/semana-01/car2_06.png"
-   ],
-   "legenda": "O cliente jura que o risco não estava lá. Com a vistoria em 3D na entrada, cada marca fica registrada e a discussão acaba. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-ep2",
-   "quando": "2026-12-29T13:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-ep2.mp4"
-   ],
-   "legenda": "O cliente do polimento sumiu há meses e ninguém percebeu. No Gestionaê Detail, os Contatos mostram quem está sem voltar e você chama com uma mensagem pronta. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st08_qui",
-   "quando": "2026-12-31T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st08_qui.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: 30 / 60 / 90.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep6",
-   "quando": "2026-12-31T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep06.mp4"
-   ],
-   "legenda": "O Tigrão errou a comissão de dois barbeiros e foi pedir ajuda ao Seu Jonas. Concorrente é concorrente, mas conta errada é problema de todo mundo. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st09_sex",
-   "quando": "2027-01-01T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st09_sex.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a caixa de perguntas.",
-   "status": "pendente"
-  },
-  {
-   "id": "feed-feed3_pergunta",
-   "quando": "2027-01-01T09:00:00-03:00",
-   "tipo": "imagem",
-   "midia": [
-    "media/semana-01/feed3_pergunta.png"
-   ],
-   "legenda": "2027 começa hoje. O que você quer resolver no seu negócio este ano? Agenda cheia, caixa que fecha certo, cliente que volta ou comissão sem discussão? Gestionaê: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-corte-2a",
-   "quando": "2027-01-02T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-corte-2a.mp4"
-   ],
-   "legenda": "O cliente do polimento sumiu há meses e ninguém percebeu. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "cancelado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st10_sex",
-   "quando": "2027-01-01T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st10_sex.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione o sticker de link para o teste grátis.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep7",
-   "quando": "2027-01-01T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep07.mp4"
-   ],
-   "legenda": "O mês foi cheio, mas o Seu Jonas nem olhou os números. O resumo do mês chega no seu e-mail, com o que fazer agora. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st11_sab",
-   "quando": "2027-01-02T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st11_sab.png"
-   ],
-   "legenda": "",
-   "manual": "Compartilhe o carrossel do feed por cima.",
-   "status": "pendente"
-  },
-  {
-   "id": "carrossel-car3",
-   "quando": "2027-01-02T10:00:00-03:00",
-   "tipo": "carrossel",
-   "midia": [
-    "media/semana-01/car3_01.png",
-    "media/semana-01/car3_02.png",
-    "media/semana-01/car3_03.png",
-    "media/semana-01/car3_04.png",
-    "media/semana-01/car3_05.png",
-    "media/semana-01/car3_06.png"
-   ],
-   "legenda": "Com corte avulso, ninguém sabe quanto vai entrar mês que vem. No Clube do Gestionaê Barber, o cliente assina e a cobrança é automática. Os Contatos mostram quem tem perfil para entrar. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-corte-2b",
-   "quando": "2027-01-03T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-corte-2b.mp4"
-   ],
-   "legenda": "Em Contatos, o Gestionaê Detail mostra quem está sem voltar e deixa uma mensagem pronta para chamar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "cancelado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st12_sab",
-   "quando": "2027-01-02T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st12_sab.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sim / Ainda não.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep8",
-   "quando": "2027-01-02T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep08.mp4"
-   ],
-   "legenda": "O Instagram bombou, mas cliente novo quase não apareceu. Curtida não corta cabelo. Veja de onde vem cada visita do seu agendamento online. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st13_dom",
-   "quando": "2027-01-03T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st13_dom.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Barbearia / Estética.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-detail-ep3",
-   "quando": "2026-12-30T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-ep3.mp4"
-   ],
-   "legenda": "Lavagem avulsa depende de o cliente lembrar de voltar. No Clube de lavagens, ele assina um plano e a cobrança é automática. O que está no plano sai incluído e o resto é pago na mesma visita. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-st14_dom",
-   "quando": "2027-01-03T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-01/st14_dom.png"
-   ],
-   "legenda": "",
-   "manual": null,
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep9",
-   "quando": "2027-01-03T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep09.mp4"
-   ],
-   "legenda": "Todo mundo diz que marca depois, e esse depois nunca chega. Deixe o próximo corte marcado com o cliente ainda na cadeira. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st01_seg",
-   "quando": "2027-01-04T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st01_seg.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a caixa de perguntas.",
-   "status": "pendente"
-  },
-  {
-   "id": "imagem-feed1",
-   "quando": "2027-01-04T09:00:00-03:00",
-   "tipo": "imagem",
-   "midia": [
-    "media/semana-02/feed1_barber.png"
-   ],
-   "legenda": "Barbeiro que só descobre a comissão no fim do mês trabalha no escuro. No Gestionaê Barber, cada atendimento fechado entra na comissão do barbeiro. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-corte-3a",
-   "quando": "2027-01-04T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-corte-3a.mp4"
-   ],
-   "legenda": "Lavagem avulsa depende de o cliente lembrar de voltar. Veja como o Valter resolveu. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "cancelado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st02_seg",
-   "quando": "2027-01-04T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st02_seg.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sim / Não.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep10",
-   "quando": "2027-01-04T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/barber-ep10.mp4"
-   ],
-   "legenda": "Degradê baixo ou social clássico? Cada um opina e o Rafa não consegue imaginar. Mostre o corte em vídeo antes de cortar: quando o cliente vê antes, ninguém reclama depois. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st03_ter",
-   "quando": "2027-01-05T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st03_ter.png"
-   ],
-   "legenda": "",
-   "manual": "Compartilhe o Reel do Detail Ep 4 por cima.",
-   "status": "pendente"
-  },
-  {
-   "id": "carrossel-w2-car1",
-   "quando": "2027-01-05T09:00:00-03:00",
-   "tipo": "carrossel",
-   "midia": [
-    "media/semana-02/car1_01.png",
-    "media/semana-02/car1_02.png",
-    "media/semana-02/car1_03.png",
-    "media/semana-02/car1_04.png",
-    "media/semana-02/car1_05.png",
-    "media/semana-02/car1_06.png",
-    "media/semana-02/car1_07.png"
-   ],
-   "legenda": "Quase sempre o cliente não some por raiva. É esquecimento. Em Contatos, o Gestionaê Barber mostra quem está sem voltar e já traz a mensagem pronta. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-corte-3b",
-   "quando": "2027-01-05T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-01/detail-corte-3b.mp4"
-   ],
-   "legenda": "Clube de lavagens: o cliente assina, a cobrança é automática, o que está no plano sai incluído. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "cancelado",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st04_ter",
-   "quando": "2027-01-05T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st04_ter.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sei na hora / Preciso procurar.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep11",
-   "quando": "2027-01-05T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/barber-ep11.mp4"
-   ],
-   "legenda": "O Rafa corta toda semana há um ano e pediu um preço melhor pra quem é fiel. O Seu Jonas não sabia nem se ele voltava no mês seguinte. Com o Clube de assinatura do Gestionaê Barber, o cliente assina uma vez e a cobrança acontece sozinha todo mês. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st05_qua",
-   "quando": "2027-01-06T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st05_qua.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sabe / Só no fim do mês.",
-   "status": "pendente"
-  },
-  {
-   "id": "imagem-feed2",
-   "quando": "2027-01-06T09:00:00-03:00",
-   "tipo": "imagem",
-   "midia": [
-    "media/semana-02/feed2_detail.png"
-   ],
-   "legenda": "Serviço extra sem aviso vira discussão na entrega. No Gestionaê Detail, o orçamento da vistoria vai para o cliente aprovar antes de você executar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-ep4",
-   "quando": "2026-12-31T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/detail-ep4.mp4"
-   ],
-   "legenda": "O Marcão tem jantar às sete e na estética ninguém sabia onde estava o carro dele. No pátio do Gestionaê Detail cada carro fica na sua etapa. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st06_qua",
-   "quando": "2027-01-06T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st06_qua.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a caixa de perguntas.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep12",
-   "quando": "2027-01-06T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/barber-ep12.mp4"
-   ],
-   "legenda": "O Seu Jonas ainda fecha o mês no caderninho e o Dudu já fez a conta sozinho. O Resumo do mês do Gestionaê Barber mostra quanto entrou, quantos atendimentos e o ticket médio. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st07_qui",
-   "quando": "2027-01-07T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st07_qui.png"
-   ],
-   "legenda": "",
-   "manual": "Compartilhe o Reel do Detail Ep 5 por cima.",
-   "status": "pendente"
-  },
-  {
-   "id": "carrossel-w2-car2",
-   "quando": "2027-01-07T09:00:00-03:00",
-   "tipo": "carrossel",
-   "midia": [
-    "media/semana-02/car2_01.png",
-    "media/semana-02/car2_02.png",
-    "media/semana-02/car2_03.png",
-    "media/semana-02/car2_04.png",
-    "media/semana-02/car2_05.png",
-    "media/semana-02/car2_06.png",
-    "media/semana-02/car2_07.png"
-   ],
-   "legenda": "Carro no pátio, cada um achando que o outro cuidou. No Gestionaê Detail, cada carro fica numa etapa e o orçamento vai para o cliente aprovar antes de executar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-ep5",
-   "quando": "2027-01-01T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/detail-ep5.mp4"
-   ],
-   "legenda": "Dois clientes chegaram às nove, cada um com a sua mensagem. A agenda do Gestionaê Detail só oferece horário livre. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st08_qui",
-   "quando": "2027-01-07T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st08_qui.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Já / Nunca.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep13",
-   "quando": "2027-01-07T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/barber-ep13.mp4"
-   ],
-   "legenda": "O Tigrão tentou levar o Dudu. No Gestionaê Barber a comissão aparece por atendimento, e o barbeiro sabe quanto fez no dia. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st09_sex",
-   "quando": "2027-01-08T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st09_sex.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a caixa de perguntas.",
-   "status": "pendente"
-  },
-  {
-   "id": "imagem-feed3",
-   "quando": "2027-01-08T09:00:00-03:00",
-   "tipo": "imagem",
-   "midia": [
-    "media/semana-02/feed3_lucro.png"
-   ],
-   "legenda": "Casa cheia não quer dizer dinheiro sobrando. O Gestionaê Barber fecha o resumo do mês, e o Gestionaê Detail mostra o lucro no Financeiro. Gestionaê: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "reel-detail-ep6",
-   "quando": "2027-01-02T12:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/detail-ep6.mp4"
-   ],
-   "legenda": "O post-it com a conta ficou perdido e a conta venceu. O Financeiro do Gestionaê Detail avisa antes do vencimento e mostra o lucro do mês. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st10_sex",
-   "quando": "2027-01-08T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st10_sex.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione o sticker de link para o teste grátis.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep14",
-   "quando": "2027-01-08T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/barber-ep14.mp4"
-   ],
-   "legenda": "Mil panfletos na praça e o cliente novo veio por indicação. No Gestionaê Barber você vê de onde cada cliente veio. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st11_sab",
-   "quando": "2027-01-09T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st11_sab.png"
-   ],
-   "legenda": "",
-   "manual": "Compartilhe o carrossel 3 do feed por cima.",
-   "status": "pendente"
-  },
-  {
-   "id": "carrossel-w2-car3",
-   "quando": "2027-01-09T10:00:00-03:00",
-   "tipo": "carrossel",
-   "midia": [
-    "media/semana-02/car3_01.png",
-    "media/semana-02/car3_02.png",
-    "media/semana-02/car3_03.png",
-    "media/semana-02/car3_04.png",
-    "media/semana-02/car3_05.png",
-    "media/semana-02/car3_06.png",
-    "media/semana-02/car3_07.png"
-   ],
-   "legenda": "Faturar não é lucrar. Cinco coisas para conferir toda semana: o que entrou, o que saiu, o que vence logo, de onde vem o cliente e quem está sem voltar. Gestionaê: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st12_sab",
-   "quando": "2027-01-09T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st12_sab.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Sei / Não sei.",
-   "status": "pendente"
-  },
-  {
-   "id": "reel-barber-ep15",
-   "quando": "2027-01-09T18:00:00-03:00",
-   "tipo": "reel",
-   "midia": [
-    "media/semana-02/barber-ep15.mp4"
-   ],
-   "legenda": "Uma piada e uma intimação: as duas mensagens para o cliente que sumiu estavam erradas. Em Contatos do Gestionaê Barber a mensagem já vem pronta. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
-   "manual": null,
-   "status": "pendente",
-   "marcar_ia": true
-  },
-  {
-   "id": "story-w2-st13_dom",
-   "quando": "2027-01-10T08:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st13_dom.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a enquete: Barbearia / Estética.",
-   "status": "pendente"
-  },
-  {
-   "id": "story-w2-st14_dom",
-   "quando": "2027-01-10T13:00:00-03:00",
-   "tipo": "story",
-   "midia": [
-    "media/semana-02/st14_dom.png"
-   ],
-   "legenda": "",
-   "manual": "Adicione a caixa de perguntas.",
-   "status": "pendente"
-  }
- ]
+  "autorizado": true,
+  "conta": "gestionae",
+  "fuso": "America/Sao_Paulo",
+  "base_cdn": "https://cdn.jsdelivr.net/gh/Murylo-Cria/gestionae-social-assets@44f521a60b33fc876c9c7c4ae5920e90743f8d04/",
+  "itens": [
+    {
+      "id": "story-st01_seg",
+      "quando": "2026-12-28T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st01_seg.png"
+      ],
+      "legenda": "",
+      "manual": "Compartilhe o Reel do Ep 1 por cima.",
+      "status": "pendente"
+    },
+    {
+      "id": "feed-feed1_barber",
+      "quando": "2026-12-28T09:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "media/semana-01/feed1_barber.png"
+      ],
+      "legenda": "Chamar custa um minuto. Cadeira vazia custa o dia inteiro. Separe 5 clientes que sumiram e mande mensagem hoje. No Gestionaê Barber, os Contatos mostram quem está sem voltar.\n\nQuantos clientes você vai chamar hoje?\n\nSiga @gestionae para ver o próximo episódio.\nTeste por 30 dias grátis: link na bio.\n\n#barbearia #barbeiro #gestaodebarbearia #gestionae",
+      "manual": null,
+      "status": "postado"
+    },
+    {
+      "id": "reel-barber-ep2",
+      "quando": "2026-12-28T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep02.mp4"
+      ],
+      "legenda": "O Rafa sumiu por dois meses e ninguém ligou. No Gestionaê Barber você manda uma mensagem pronta para quem sumiu. Teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "postado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st02_seg",
+      "quando": "2026-12-28T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st02_seg.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sim / Quase nunca.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-detail-ep1",
+      "quando": "2026-12-28T18:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-ep1.mp4"
+      ],
+      "legenda": "O Beto jura que o risco no carro veio da lavagem. Sem registro, é a palavra de um contra a do outro. Na entrada, o Gestionaê Detail marca cada detalhe do carro em 3D, antes de lavar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "postado",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-barber-ep3",
+      "quando": "2026-12-28T21:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep03.mp4"
+      ],
+      "legenda": "Terça, 15h, ninguém na barbearia, e o aluguel vence do mesmo jeito. Ainda tem o Tigrão tentando levar o Dudu. Veja os dias vazios da agenda e chame quem pode vir. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "postado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st03_ter",
+      "quando": "2026-12-29T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st03_ter.png"
+      ],
+      "legenda": "",
+      "manual": null,
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-car1",
+      "quando": "2026-12-29T09:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "media/semana-01/car1_01.png",
+        "media/semana-01/car1_02.png",
+        "media/semana-01/car1_03.png",
+        "media/semana-01/car1_04.png",
+        "media/semana-01/car1_05.png",
+        "media/semana-01/car1_06.png",
+        "media/semana-01/car1_07.png"
+      ],
+      "legenda": "Comissão no caderno, cliente que some, terça vazia, caixa que não bate e mensalidade cobrada na mão. Qual desses furos pesa mais na sua barbearia? Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "postado",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-detail-corte-1a",
+      "quando": "2026-12-29T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-corte-1a.mp4"
+      ],
+      "legenda": "O Beto diz que o carro foi riscado na lavagem, e o Valter precisa provar que não. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st04_ter",
+      "quando": "2026-12-29T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st04_ter.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a caixa de perguntas.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep4",
+      "quando": "2026-12-30T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep04.mp4"
+      ],
+      "legenda": "Dois clientes, um horário, uma cadeira. Um marcou no zap, o outro no caderno. Uma agenda só, com o horário livre à vista, evita esse sufoco. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st05_qua",
+      "quando": "2026-12-30T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st05_qua.png"
+      ],
+      "legenda": "",
+      "manual": "Compartilhe o Reel do Detail por cima.",
+      "status": "pendente"
+    },
+    {
+      "id": "feed-feed2_detail",
+      "quando": "2026-12-30T09:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "media/semana-01/feed2_detail.png"
+      ],
+      "legenda": "Registre o carro antes de lavar. Foto, anotação ou 3D: o que importa é provar como ele chegou. No Gestionaê Detail, a vistoria é em 3D, com cada marca no lugar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-corte-1b",
+      "quando": "2027-01-01T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-corte-1b.mp4"
+      ],
+      "legenda": "Na entrada, a vistoria em 3D marca cada detalhe do carro antes de lavar. Na saída, nada de discussão. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st06_qua",
+      "quando": "2026-12-30T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st06_qua.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sempre / Às vezes.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep5",
+      "quando": "2027-01-01T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep05.mp4"
+      ],
+      "legenda": "Faltam quarenta reais no caixa e cada um anotou num lugar. No fechamento, o esperado e o contado ficam lado a lado. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st07_qui",
+      "quando": "2026-12-31T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st07_qui.png"
+      ],
+      "legenda": "",
+      "manual": null,
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-car2",
+      "quando": "2026-12-31T09:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "media/semana-01/car2_01.png",
+        "media/semana-01/car2_02.png",
+        "media/semana-01/car2_03.png",
+        "media/semana-01/car2_04.png",
+        "media/semana-01/car2_05.png",
+        "media/semana-01/car2_06.png"
+      ],
+      "legenda": "O cliente jura que o risco não estava lá. Com a vistoria em 3D na entrada, cada marca fica registrada e a discussão acaba. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-ep2",
+      "quando": "2026-12-29T13:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-ep2.mp4"
+      ],
+      "legenda": "O cliente do polimento sumiu há meses e ninguém percebeu. No Gestionaê Detail, os Contatos mostram quem está sem voltar e você chama com uma mensagem pronta. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "postado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st08_qui",
+      "quando": "2026-12-31T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st08_qui.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: 30 / 60 / 90.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep6",
+      "quando": "2027-01-03T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep06.mp4"
+      ],
+      "legenda": "O Tigrão errou a comissão de dois barbeiros e foi pedir ajuda ao Seu Jonas. Concorrente é concorrente, mas conta errada é problema de todo mundo. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st09_sex",
+      "quando": "2027-01-01T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st09_sex.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a caixa de perguntas.",
+      "status": "pendente"
+    },
+    {
+      "id": "feed-feed3_pergunta",
+      "quando": "2027-01-01T09:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "media/semana-01/feed3_pergunta.png"
+      ],
+      "legenda": "2027 começa hoje. O que você quer resolver no seu negócio este ano? Agenda cheia, caixa que fecha certo, cliente que volta ou comissão sem discussão? Gestionaê: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-corte-2a",
+      "quando": "2027-01-02T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-corte-2a.mp4"
+      ],
+      "legenda": "O cliente do polimento sumiu há meses e ninguém percebeu. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st10_sex",
+      "quando": "2027-01-01T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st10_sex.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione o sticker de link para o teste grátis.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep7",
+      "quando": "2027-01-05T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep07.mp4"
+      ],
+      "legenda": "O mês foi cheio, mas o Seu Jonas nem olhou os números. O resumo do mês chega no seu e-mail, com o que fazer agora. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st11_sab",
+      "quando": "2027-01-02T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st11_sab.png"
+      ],
+      "legenda": "",
+      "manual": "Compartilhe o carrossel do feed por cima.",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-car3",
+      "quando": "2027-01-02T10:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "media/semana-01/car3_01.png",
+        "media/semana-01/car3_02.png",
+        "media/semana-01/car3_03.png",
+        "media/semana-01/car3_04.png",
+        "media/semana-01/car3_05.png",
+        "media/semana-01/car3_06.png"
+      ],
+      "legenda": "Com corte avulso, ninguém sabe quanto vai entrar mês que vem. No Clube do Gestionaê Barber, o cliente assina e a cobrança é automática. Os Contatos mostram quem tem perfil para entrar. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-corte-2b",
+      "quando": "2027-01-03T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-corte-2b.mp4"
+      ],
+      "legenda": "Em Contatos, o Gestionaê Detail mostra quem está sem voltar e deixa uma mensagem pronta para chamar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st12_sab",
+      "quando": "2027-01-02T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st12_sab.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sim / Ainda não.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep8",
+      "quando": "2027-01-07T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep08.mp4"
+      ],
+      "legenda": "O Instagram bombou, mas cliente novo quase não apareceu. Curtida não corta cabelo. Veja de onde vem cada visita do seu agendamento online. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st13_dom",
+      "quando": "2027-01-03T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st13_dom.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Barbearia / Estética.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-detail-ep3",
+      "quando": "2026-12-31T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-ep3.mp4"
+      ],
+      "legenda": "Lavagem avulsa depende de o cliente lembrar de voltar. No Clube de lavagens, ele assina um plano e a cobrança é automática. O que está no plano sai incluído e o resto é pago na mesma visita. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-st14_dom",
+      "quando": "2027-01-03T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-01/st14_dom.png"
+      ],
+      "legenda": "",
+      "manual": null,
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep9",
+      "quando": "2027-01-09T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep09.mp4"
+      ],
+      "legenda": "Todo mundo diz que marca depois, e esse depois nunca chega. Deixe o próximo corte marcado com o cliente ainda na cadeira. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st01_seg",
+      "quando": "2027-01-04T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st01_seg.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a caixa de perguntas.",
+      "status": "pendente"
+    },
+    {
+      "id": "imagem-feed1",
+      "quando": "2027-01-04T09:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "media/semana-02/feed1_barber.png"
+      ],
+      "legenda": "Barbeiro que só descobre a comissão no fim do mês trabalha no escuro. No Gestionaê Barber, cada atendimento fechado entra na comissão do barbeiro. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-corte-3a",
+      "quando": "2027-01-04T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-corte-3a.mp4"
+      ],
+      "legenda": "Lavagem avulsa depende de o cliente lembrar de voltar. Veja como o Valter resolveu. A história completa está no perfil. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st02_seg",
+      "quando": "2027-01-04T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st02_seg.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sim / Não.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep10",
+      "quando": "2027-01-11T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/barber-ep10.mp4"
+      ],
+      "legenda": "Degradê baixo ou social clássico? Cada um opina e o Rafa não consegue imaginar. Mostre o corte em vídeo antes de cortar: quando o cliente vê antes, ninguém reclama depois. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st03_ter",
+      "quando": "2027-01-05T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st03_ter.png"
+      ],
+      "legenda": "",
+      "manual": "Compartilhe o Reel do Detail Ep 4 por cima.",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-w2-car1",
+      "quando": "2027-01-05T09:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "media/semana-02/car1_01.png",
+        "media/semana-02/car1_02.png",
+        "media/semana-02/car1_03.png",
+        "media/semana-02/car1_04.png",
+        "media/semana-02/car1_05.png",
+        "media/semana-02/car1_06.png",
+        "media/semana-02/car1_07.png"
+      ],
+      "legenda": "Quase sempre o cliente não some por raiva. É esquecimento. Em Contatos, o Gestionaê Barber mostra quem está sem voltar e já traz a mensagem pronta. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-corte-3b",
+      "quando": "2027-01-05T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-01/detail-corte-3b.mp4"
+      ],
+      "legenda": "Clube de lavagens: o cliente assina, a cobrança é automática, o que está no plano sai incluído. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st04_ter",
+      "quando": "2027-01-05T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st04_ter.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sei na hora / Preciso procurar.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep11",
+      "quando": "2027-01-13T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/barber-ep11.mp4"
+      ],
+      "legenda": "O Rafa corta toda semana há um ano e pediu um preço melhor pra quem é fiel. O Seu Jonas não sabia nem se ele voltava no mês seguinte. Com o Clube de assinatura do Gestionaê Barber, o cliente assina uma vez e a cobrança acontece sozinha todo mês. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st05_qua",
+      "quando": "2027-01-06T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st05_qua.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sabe / Só no fim do mês.",
+      "status": "pendente"
+    },
+    {
+      "id": "imagem-feed2",
+      "quando": "2027-01-06T09:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "media/semana-02/feed2_detail.png"
+      ],
+      "legenda": "Serviço extra sem aviso vira discussão na entrega. No Gestionaê Detail, o orçamento da vistoria vai para o cliente aprovar antes de você executar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-ep4",
+      "quando": "2027-01-02T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/detail-ep4.mp4"
+      ],
+      "legenda": "O Marcão tem jantar às sete e na estética ninguém sabia onde estava o carro dele. No pátio do Gestionaê Detail cada carro fica na sua etapa. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st06_qua",
+      "quando": "2027-01-06T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st06_qua.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a caixa de perguntas.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep12",
+      "quando": "2027-01-15T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/barber-ep12.mp4"
+      ],
+      "legenda": "O Seu Jonas ainda fecha o mês no caderninho e o Dudu já fez a conta sozinho. O Resumo do mês do Gestionaê Barber mostra quanto entrou, quantos atendimentos e o ticket médio. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st07_qui",
+      "quando": "2027-01-07T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st07_qui.png"
+      ],
+      "legenda": "",
+      "manual": "Compartilhe o Reel do Detail Ep 5 por cima.",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-w2-car2",
+      "quando": "2027-01-07T09:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "media/semana-02/car2_01.png",
+        "media/semana-02/car2_02.png",
+        "media/semana-02/car2_03.png",
+        "media/semana-02/car2_04.png",
+        "media/semana-02/car2_05.png",
+        "media/semana-02/car2_06.png",
+        "media/semana-02/car2_07.png"
+      ],
+      "legenda": "Carro no pátio, cada um achando que o outro cuidou. No Gestionaê Detail, cada carro fica numa etapa e o orçamento vai para o cliente aprovar antes de executar. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-ep5",
+      "quando": "2027-01-04T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/detail-ep5.mp4"
+      ],
+      "legenda": "Dois clientes chegaram às nove, cada um com a sua mensagem. A agenda do Gestionaê Detail só oferece horário livre. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st08_qui",
+      "quando": "2027-01-07T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st08_qui.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Já / Nunca.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep13",
+      "quando": "2027-01-17T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/barber-ep13.mp4"
+      ],
+      "legenda": "O Tigrão tentou levar o Dudu. No Gestionaê Barber a comissão aparece por atendimento, e o barbeiro sabe quanto fez no dia. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st09_sex",
+      "quando": "2027-01-08T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st09_sex.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a caixa de perguntas.",
+      "status": "pendente"
+    },
+    {
+      "id": "imagem-feed3",
+      "quando": "2027-01-08T09:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "media/semana-02/feed3_lucro.png"
+      ],
+      "legenda": "Casa cheia não quer dizer dinheiro sobrando. O Gestionaê Barber fecha o resumo do mês, e o Gestionaê Detail mostra o lucro no Financeiro. Gestionaê: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "reel-detail-ep6",
+      "quando": "2027-01-06T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/detail-ep6.mp4"
+      ],
+      "legenda": "O post-it com a conta ficou perdido e a conta venceu. O Financeiro do Gestionaê Detail avisa antes do vencimento e mostra o lucro do mês. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st10_sex",
+      "quando": "2027-01-08T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st10_sex.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione o sticker de link para o teste grátis.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep14",
+      "quando": "2027-01-19T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/barber-ep14.mp4"
+      ],
+      "legenda": "Mil panfletos na praça e o cliente novo veio por indicação. No Gestionaê Barber você vê de onde cada cliente veio. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st11_sab",
+      "quando": "2027-01-09T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st11_sab.png"
+      ],
+      "legenda": "",
+      "manual": "Compartilhe o carrossel 3 do feed por cima.",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-w2-car3",
+      "quando": "2027-01-09T10:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "media/semana-02/car3_01.png",
+        "media/semana-02/car3_02.png",
+        "media/semana-02/car3_03.png",
+        "media/semana-02/car3_04.png",
+        "media/semana-02/car3_05.png",
+        "media/semana-02/car3_06.png",
+        "media/semana-02/car3_07.png"
+      ],
+      "legenda": "Faturar não é lucrar. Cinco coisas para conferir toda semana: o que entrou, o que saiu, o que vence logo, de onde vem o cliente e quem está sem voltar. Gestionaê: teste 30 dias grátis em gestionae.com.br",
+      "manual": null,
+      "status": "cancelado",
+      "marcar_ia": true,
+      "obs": "2026-12-29: sem alcance (3-4 views); foco em 1 Reels por dia"
+    },
+    {
+      "id": "story-w2-st12_sab",
+      "quando": "2027-01-09T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st12_sab.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Sei / Não sei.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-barber-ep15",
+      "quando": "2027-01-20T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-02/barber-ep15.mp4"
+      ],
+      "legenda": "Uma piada e uma intimação: as duas mensagens para o cliente que sumiu estavam erradas. Em Contatos do Gestionaê Barber a mensagem já vem pronta. Gestionaê Barber: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua barbearia? Conta nos comentários.\n\n#barbearia #barbeiro #gestaodebarbearia #donodebarbearia #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "story-w2-st13_dom",
+      "quando": "2027-01-10T08:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st13_dom.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a enquete: Barbearia / Estética.",
+      "status": "pendente"
+    },
+    {
+      "id": "story-w2-st14_dom",
+      "quando": "2027-01-10T13:00:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "media/semana-02/st14_dom.png"
+      ],
+      "legenda": "",
+      "manual": "Adicione a caixa de perguntas.",
+      "status": "pendente"
+    },
+    {
+      "id": "reel-detail-ep7",
+      "quando": "2027-01-08T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-03/detail-ep7.mp4"
+      ],
+      "legenda": "O Marcão confia no Valter, mas a vistoria de entrada é feita do mesmo jeito. Com o carro marcado em 3D, ninguém precisa jurar quem amassou a porta. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-detail-ep8",
+      "quando": "2027-01-10T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-03/detail-ep8.mp4"
+      ],
+      "legenda": "O Valter perguntou quatro vezes pelo carro do Marcão e atrasou o serviço do Léo. Com o pátio por etapas, o dono olha na tela e a equipe trabalha. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-detail-ep9",
+      "quando": "2027-01-12T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-03/detail-ep9.mp4"
+      ],
+      "legenda": "Sexta tá cheio? O Valter jurou que sim e quase perdeu o serviço do Beto. Na agenda, o horário livre aparece na hora. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-detail-ep10",
+      "quando": "2027-01-14T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-03/detail-ep10.mp4"
+      ],
+      "legenda": "O Valter achou que o Marcão tinha sumido. Nos Contatos ele viu quem está há 28 dias, dentro do normal, e quem está há 90, esse sim sumiu. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-detail-ep11",
+      "quando": "2027-01-16T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-03/detail-ep11.mp4"
+      ],
+      "legenda": "Chuva forte, estética vazia, e a mensalidade do Clube de lavagens já tinha entrado sozinha. Cobrança automática dos assinantes. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    },
+    {
+      "id": "reel-detail-ep12",
+      "quando": "2027-01-18T12:00:00-03:00",
+      "tipo": "reel",
+      "midia": [
+        "media/semana-03/detail-ep12.mp4"
+      ],
+      "legenda": "O caixa não bateu e o Valter quase acusou o Léo. No Financeiro, cada entrada e cada saída fica lançada. Gestionaê Detail: teste 30 dias grátis em gestionae.com.br\n\nIsso já aconteceu na sua estética? Conta nos comentários.\n\n#esteticaautomotiva #detailing #lavagemautomotiva #gestaodeestetica #gestionae",
+      "manual": null,
+      "status": "pendente",
+      "marcar_ia": true
+    }
+  ]
 }
