@@ -328,7 +328,8 @@
       ],
       "legenda": "",
       "manual": "Compartilhe o carrossel do feed por cima.",
-      "status": "pendente"
+      "status": "cancelado",
+      "obs": "2027-01-01: remete a carrossel do feed que foi cancelado (sem alcance); nao postar"
     },
     {
       "id": "carrossel-car3",
